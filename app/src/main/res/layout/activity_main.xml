@@ -1,83 +1,47 @@
-
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:orientation="vertical"
-    android:padding="20dp"
-    android:background="#121212"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
-
-    <TextView
-        android:text="SYNOWSKI EQ"
-        android:textSize="28sp"
-        android:textStyle="bold"
-        android:textColor="#FFFFFF"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content" />
-
-    <TextView
-        android:text="Equalizer Android - Native APK"
-        android:textSize="14sp"
-        android:textColor="#AAAAAA"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content" />
-
-    <Button
-        android:id="@+id/btnPlay"
-        android:text="PLAY MUSIK TEST"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:padding="16dp">
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginTop="20dp" />
-
-    <TextView
-        android:text="BASS"
-        android:textColor="#FFFFFF"
-        android:textStyle="bold"
-        android:layout_marginTop="30dp"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content" />
-    <SeekBar
-        android:id="@+id/seekBass"
-        android:max="100"
-        android:progress="50"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
-
-    <TextView
-        android:text="MID"
-        android:textColor="#FFFFFF"
-        android:textStyle="bold"
-        android:layout_marginTop="15dp"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content" />
-    <SeekBar
-        android:id="@+id/seekMid"
-        android:max="100"
-        android:progress="50"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
-
-    <TextView
-        android:text="TREBLE"
-        android:textColor="#FFFFFF"
-        android:textStyle="bold"
-        android:layout_marginTop="15dp"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content" />
-    <SeekBar
-        android:id="@+id/seekTreble"
-        android:max="100"
-        android:progress="50"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
-
-    <TextView
-        android:id="@+id/txtStatus"
-        android:text="Status: Belum jalan"
-        android:textColor="#00FF88"
-        android:textSize="14sp"
-        android:layout_marginTop="25dp"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content" />
-
-</LinearLayout>
+        android:orientation="vertical">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="SYNOWSKI EQ" android:textColor="#FFFFFF" android:textSize="28sp" android:textStyle="bold" android:gravity="center" />
+        <TextView android:id="@+id/tvStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="EQ Aktif - 5 Band" android:textColor="#00E5FF" android:gravity="center" android:layout_marginTop="4dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="24dp" android:weightSum="5">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="60Hz" android:textColor="#FFF" />
+                <SeekBar android:id="@+id/seek60" android:layout_width="160dp" android:layout_height="wrap_content" android:rotation="-90" android:layout_marginTop="70dp" android:layout_marginBottom="70dp" />
+                <TextView android:id="@+id/lbl60" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0dB" android:textColor="#00E5FF" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="230Hz" android:textColor="#FFF" />
+                <SeekBar android:id="@+id/seek230" android:layout_width="160dp" android:layout_height="wrap_content" android:rotation="-90" android:layout_marginTop="70dp" android:layout_marginBottom="70dp" />
+                <TextView android:id="@+id/lbl230" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0dB" android:textColor="#00E5FF" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="910Hz" android:textColor="#FFF" />
+                <SeekBar android:id="@+id/seek910" android:layout_width="160dp" android:layout_height="wrap_content" android:rotation="-90" android:layout_marginTop="70dp" android:layout_marginBottom="70dp" />
+                <TextView android:id="@+id/lbl910" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0dB" android:textColor="#00E5FF" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3.6KHz" android:textColor="#FFF" />
+                <SeekBar android:id="@+id/seek3600" android:layout_width="160dp" android:layout_height="wrap_content" android:rotation="-90" android:layout_marginTop="70dp" android:layout_marginBottom="70dp" />
+                <TextView android:id="@+id/lbl3600" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0dB" android:textColor="#00E5FF" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="14KHz" android:textColor="#FFF" />
+                <SeekBar android:id="@+id/seek14000" android:layout_width="160dp" android:layout_height="wrap_content" android:rotation="-90" android:layout_marginTop="70dp" android:layout_marginBottom="70dp" />
+                <TextView android:id="@+id/lbl14000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0dB" android:textColor="#00E5FF" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="16dp">
+            <Button android:id="@+id/btnBass" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="BASS" />
+            <Button android:id="@+id/btnFlat" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="FLAT" android:layout_marginStart="8dp" android:layout_marginEnd="8dp" />
+            <Button android:id="@+id/btnTreble" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="TREBLE" />
+        </LinearLayout>
+        <Button android:id="@+id/btnReset" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="RESET EQ" android:layout_marginTop="12dp" />
+    </LinearLayout>
+</ScrollView>
