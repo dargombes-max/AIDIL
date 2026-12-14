@@ -1,2 +1,2 @@
-rootProject.name = "AIDIL Equalizer"
+rootProject.name = "SynowskiEQ"
 include ':app'
